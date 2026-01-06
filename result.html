@@ -1,0 +1,33 @@
+<html>
+  <head>
+    <title>Square Finder App</title>
+    <link rel="stylesheet" href="css/mystyle.css">
+  </head>
+  <body>
+     <div class="nav">
+             <a href="index.html">Home</a>
+             <a href="about.html">AboutUs</a>
+     </div>
+    <br/>
+       <div class="card">
+       <h1> Result Page</h1>
+     <br/>
+        <div class="result-box">
+        <h3 id="msg"></h3>
+        </div>
+       </div>
+       <script>
+         let msg=document.getElementById("msg");
+         let res=localStorage.getItem("res");
+         if(res===null){
+               alert("Back to Home");
+               window.location.href="index.html";
+               } else {
+
+                  msg.innerHTML=res;
+localStorage.removeItem("res");
+           }
+      
+      </script>
+  </body>
+</html>
